@@ -1,5 +1,3 @@
-## Módulos
-
 Son archivos con extensión .py .pyc (Python compilado) ó archivos escritos en C para CPython que poseen su propio espacio de nombres y que puede contener variables, funciones, clases e incluso otros módulos.
 
 Sirve para organizar y reutilizar código (modularización y reutilización)
@@ -57,5 +55,7 @@ multiplicar(7,5)
 
 
 ----
+
+__[Back to Home](wiki/Home)__
 
 https://www.youtube.com/watch?v=t93x-vnFvP4&list=PLU8oAlHdN5BlvPxziopYZRd55pdqFwkeS&index=34
