@@ -55,7 +55,6 @@ multiplicar(7,5)
 
 
 ----
-
-__[Back to Home](wiki/Home)__
+[Back to Home](wiki)
 
 https://www.youtube.com/watch?v=t93x-vnFvP4&list=PLU8oAlHdN5BlvPxziopYZRd55pdqFwkeS&index=34
