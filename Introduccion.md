@@ -22,4 +22,3 @@ No command 'python3.6' found
 ```
 
 ----
-[Back to Home](wiki)
