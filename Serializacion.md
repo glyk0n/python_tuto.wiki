@@ -42,7 +42,68 @@ lista=pickle.load(fichero)
 print(lista)
 ```
 
+#### Ejemplo. Serializar Objetos
+
+A partir de un objeto creado:
+
+```python
+# Objeto: Vehiculo
+class Vehiculo():
+	def __init__(self,marca,modelo):
+		self.marca=marca
+		self.modelo=modelo
+		self.enmarcha=False
+		
+	def arrancar(self):
+		self.enmarcha=True
+		
+	def frenar(self):
+		self.enmarcha=False
+		
+	def estado(self):
+		print ("Marca: ", self.marca, "\nModelo: ", self.modelo, "\nEstado: ", self.enmarcha)
+```
+
+Se ha importado la librería Pickle y se han creado un par de objetos:
+
+```python
+# Fichero: uso.py
+from Vehiculo import Vehiculo
+import Pickle
+
+coche1=Vehiculo("Seat","León")
+coche2=Vehiculo("Peugeot","308")
+coche3=Vehiculo("Porsche","Panamera")
+
+# Metemos los objetos en una colección
+coches=[coche1, coche2, coche3]
+
+# Creamos una variable en la que introducimos los ficheros serializados
+fichero=open("loscoches","wb")
+
+pickle.dump(coches,fichero)
+
+fichero.close
+
+del(fichero)
+
+```
+
+Para realziar el proceso inverso
+
+```python
+# Fichero: lectura.py
+
+ficheroApertura=open("loscoches", "rb")
+
+misCoches=pickle.load(ficheroApertura)
+
+ficheroApertura.close()
+
+for c in misCoches:
+	print(c.marca)
+```
 
 ----
 https://www.youtube.com/watch?v=SOimkkfQIOM&list=PLU8oAlHdN5BlvPxziopYZRd55pdqFwkeS&index=39
-
+https://www.youtube.com/watch?v=CkfDnMC79b4&list=PLU8oAlHdN5BlvPxziopYZRd55pdqFwkeS&index=40
